@@ -1,0 +1,17 @@
+{
+  "files": {
+    "main.css": "/static/css/main.d0bba0f0.css",
+    "main.js": "/static/js/main.5437537e.js",
+    "static/media/light.ttf": "/static/media/light.bd0da9347829d61dbadd.ttf",
+    "static/media/bold.ttf": "/static/media/bold.e854a96a4accdbeee7f8.ttf",
+    "static/media/cat.jpg": "/static/media/cat.8d028577098cb4d03922.jpg",
+    "static/media/Twist Jelly Demo.otf": "/static/media/Twist Jelly Demo.4f2299f16288c7fe6cb8.otf",
+    "index.html": "/index.html",
+    "main.d0bba0f0.css.map": "/static/css/main.d0bba0f0.css.map",
+    "main.5437537e.js.map": "/static/js/main.5437537e.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.d0bba0f0.css",
+    "static/js/main.5437537e.js"
+  ]
+}
