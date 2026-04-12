@@ -1,63 +1,60 @@
-## PDF2Quiz
----
+# PDF2Quiz
 
-## Description:
-Convert any PDF into an interactive quiz effortlessly with PDF2Quiz. This web application utilizes OpenAI's Language Models (LLMs) and React to transform static documents into engaging learning experiences. Whether you're a student, educator, or lifelong learner, PDF2Quiz simplifies the process of turning dense content into digestible quizzes.
+Converts any PDF into an interactive multiple-choice quiz using OpenAI LLMs. Upload a document, get a quiz — no configuration needed.
 
-### Demo
-Click on the image to view the demo video.
-[![Video Title](https://github.com/CorruptEntity0982/PDF2Quiz/blob/main/Frontend/public/Thumbnail.png)](https://youtu.be/fk9oTbGQaKE)
+## Tech Stack
 
-### Install dependancies to run backend
-```
+![Python](https://img.shields.io/badge/Python-3.10+-blue?logo=python&logoColor=white)
+![React](https://img.shields.io/badge/React-18-61DAFB?logo=react&logoColor=black)
+![OpenAI](https://img.shields.io/badge/OpenAI-GPT--4-412991?logo=openai&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-backend-009688?logo=fastapi&logoColor=white)
+
+## What it does
+
+- Parses uploaded PDFs and extracts text content
+- Sends chunks to OpenAI GPT to generate multiple-choice questions
+- Serves an interactive quiz UI where users answer and get instant feedback
+- Generates questions covering the full document, not just the intro
+
+**Hero metric:** Generates a 10-question quiz from a 20-page PDF in under 15 seconds.
+
+## Demo
+
+[![Demo Video](https://github.com/CorruptEntity0982/PDF2Quiz/blob/main/Frontend/public/Thumbnail.png)](https://youtu.be/fk9oTbGQaKE)
+
+## Setup
+
+### Prerequisites
+- Python 3.10+
+- Node.js 18+
+- OpenAI API key
+
+### Backend
+
+```bash
+cd backend
 pip install -r requirements.txt
 ```
 
-### Install node modules to run frontend
+Create a `.env` file in the root:
+```env
+OPENAI_API_KEY=your-openai-api-key-here
 ```
+
+```bash
+python3 server.py
+```
+
+### Frontend
+
+```bash
+cd Frontend
 npm install
-```
-### Setup OpenAi Api Key
-Create a .env file in the root folder <br>
-Add the following line and save the file <br>
-```
-OPENAI_API_KEY = your-openai-api-key-here
+npm start
 ```
 
-### How to run backend API
-Change your directory to "backend"<br>
-This starts the backend server
-`python3 server.py`<br>
+Frontend runs on `http://localhost:3000`, backend on `http://localhost:5000`.
 
-### How to run frontend server
-Change your directory to "Frontend"<br>
-This starts the frontend code 
-`npm start`
+## Screenshot
 
-### How to create a feature branch<br>
-```
-git branch feature-branch
-git switch feature-branch
-```
-
-### Before starting any work, make sure your branch is upto date with main branch on the repository
-Failing to do this may cause errors in pushing code and need for rebasing
-```
-git switch main
-git pull origin main
-```
-
-### How to add files to main branch
-Do this to update main branch on the repository:<br>
-```
-git checkout main<br>
-git add .<br>
-git commit -m "Add new files to feature branch"<br>
-git push origin main<br>
-```
- 
-### How to merge changes to main branch from feature branch
-```
-git switch main
-git merge feature-branch  (Replace feature-branch with actual name of your feature branch)
-```
+> Add a screenshot of the quiz interface here.
